@@ -1,16 +1,11 @@
-# First Tool-Using AI (Local Price Lookup)
+# Agentic Price Lookup (Local Tool-Calling Loop)
 
-## Overview
-A minimal Python tool-use loop where an LLM calls a local `get_item_price` function against `prices.json` instead of guessing prices.
+A lightweight Python agentic workflow built with the Google GenAI SDK (`google-genai`) and `gemini-3.5-flash-lite`. The script exposes a local Python function (`get_item_price`) as a structured tool so the LLM can query a local agricultural product dataset (`prices.json`) and return grounded pricing and stock status answers.
 
-## Tool-Use Loop Steps
-1. **Prompt + Tool Schema:** The script sends the user's question and the `get_item_price` JSON schema to the model.
-2. **Tool Call Decision:** The model decides to invoke `get_item_price` and returns the item argument.
-3. **Local Execution:** Python runs `get_item_price(item_name)` and reads local `prices.json`.
-4. **Tool Output Returned:** The script sends the JSON result back as a tool message to the model.
-5. **Final Answer:** The model uses the returned data to generate the final response for the user.
+## Project Structure
 
-## Setup & Run
-1. Install dependencies: `pip install openai`
-2. Set your API key: `export OPENAI_API_KEY="your_key_here"`
-3. Run the script: `python agent_price_lookup.py`
+```text
+AgenticAIdevops/
+├── agent_price_lookup.py   # Tool declaration, Gemini API orchestration, and local execution loop
+├── prices.json             # 25-item local agricultural price and stock dataset
+└── README.md               # Project documentation and setup instructions
