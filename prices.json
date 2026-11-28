@@ -1,0 +1,152 @@
+{
+  "arabica coffee beans": {
+    "price": 14.50,
+    "unit": "kg",
+    "category": "commodities",
+    "in_stock": true
+  },
+  "robusta coffee beans": {
+    "price": 10.80,
+    "unit": "kg",
+    "category": "commodities",
+    "in_stock": true
+  },
+  "white teff grain": {
+    "price": 5.90,
+    "unit": "kg",
+    "category": "grains",
+    "in_stock": true
+  },
+  "red teff grain": {
+    "price": 5.20,
+    "unit": "kg",
+    "category": "grains",
+    "in_stock": true
+  },
+  "teff flour": {
+    "price": 6.40,
+    "unit": "kg",
+    "category": "grains",
+    "in_stock": true
+  },
+  "raw forest honey": {
+    "price": 11.25,
+    "unit": "kg",
+    "category": "apiculture",
+    "in_stock": true
+  },
+  "refined beeswax": {
+    "price": 18.00,
+    "unit": "kg",
+    "category": "apiculture",
+    "in_stock": true
+  },
+  "sesame seeds": {
+    "price": 4.75,
+    "unit": "kg",
+    "category": "oilseeds",
+    "in_stock": true
+  },
+  "chickpeas": {
+    "price": 3.40,
+    "unit": "kg",
+    "category": "legumes",
+    "in_stock": true
+  },
+  "red kidney beans": {
+    "price": 3.85,
+    "unit": "kg",
+    "category": "legumes",
+    "in_stock": true
+  },
+  "green mung beans": {
+    "price": 4.10,
+    "unit": "kg",
+    "category": "legumes",
+    "in_stock": false
+  },
+  "yellow maize": {
+    "price": 2.30,
+    "unit": "kg",
+    "category": "grains",
+    "in_stock": true
+  },
+  "malting barley": {
+    "price": 2.85,
+    "unit": "kg",
+    "category": "grains",
+    "in_stock": true
+  },
+  "sunflower oil": {
+    "price": 7.60,
+    "unit": "liter",
+    "category": "oils",
+    "in_stock": true
+  },
+  "avocado oil": {
+    "price": 13.90,
+    "unit": "liter",
+    "category": "oils",
+    "in_stock": true
+  },
+  "dried ginger root": {
+    "price": 8.20,
+    "unit": "kg",
+    "category": "spices",
+    "in_stock": true
+  },
+  "turmeric powder": {
+    "price": 7.15,
+    "unit": "kg",
+    "category": "spices",
+    "in_stock": true
+  },
+  "black cardamom pods": {
+    "price": 22.40,
+    "unit": "kg",
+    "category": "spices",
+    "in_stock": false
+  },
+  "dap fertilizer": {
+    "price": 42.00,
+    "unit": "50kg bag",
+    "category": "inputs",
+    "in_stock": true
+  },
+  "urea fertilizer": {
+    "price": 38.50,
+    "unit": "50kg bag",
+    "category": "inputs",
+    "in_stock": true
+  },
+  "improved maize seed": {
+    "price": 16.75,
+    "unit": "10kg bag",
+    "category": "inputs",
+    "in_stock": true
+  },
+  "drip irrigation kit": {
+    "price": 125.00,
+    "unit": "set",
+    "category": "equipment",
+    "in_stock": true
+  },
+  "solar grain moisture meter": {
+    "price": 89.00,
+    "unit": "unit",
+    "category": "equipment",
+    "in_stock": true
+  },
+  "hermetic grain storage bag": {
+    "price": 9.50,
+    "unit": "100kg bag",
+    "category": "storage",
+    "in_stock": true
+  },
+  "raw cotton lint": {
+    "price": 6.80,
+    "unit": "kg",
+    "category": "fibers",
+    "in_stock": false
+  }
+}
